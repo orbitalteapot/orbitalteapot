@@ -13,14 +13,14 @@
 
 **I write code that makes things move.**
 
-It began with electrical cabinets, motors and the odd road tunnel. Then the cabinets got networks, the networks got software, and lately the software has opinions of its own.
+I started with electrical cabinets, motors and road tunnels. From there I moved on to control systems, networks and software, and now also AI.
 
-After hours it's open source, engines, racing, software that trades by rules instead of gut feeling, and a homelab with far too many self-hosted services. Plus a part-time Master's in Artificial Intelligence.
+In my spare time I work on open source projects, cars, automated trading and my homelab. I'm also taking a part-time Master's in Artificial Intelligence.
 
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/orbitalteapot/orbitalteapot/main/assets/about-narrow.svg">
-  <img src="assets/about.svg" alt="From the shop floor up, seven fields and counting. 2007: electrical. 2011: control systems. 2015: vision. 2018: software, networks and infrastructure. 2024: AI." width="100%">
+  <img src="assets/about.svg" alt="Experience, what I have worked with since 2007. 2007: electrical. 2011: control systems. 2015: vision. 2018: software, networks and infrastructure. 2024: AI." width="100%">
 </picture>
 </p>
 
@@ -34,7 +34,7 @@ Free, open source and yours to build on.
 <a href="https://github.com/orbitalteapot/OpenAudible-BookOrganizer">
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/orbitalteapot/orbitalteapot/main/assets/bookorganizer-narrow.webp">
-  <img src="assets/bookorganizer.webp" alt="OpenAudible BookOrganizer (C#): files loose audiobooks by author, series and number, leaves a gap where a book is missing, and never touches the originals. Desktop app, server or Docker." width="100%">
+  <img src="assets/bookorganizer.webp" alt="OpenAudible BookOrganizer (C#). Sorts the audiobooks you download with OpenAudible into folders by author, series and number. It also shows which books you are missing in a series, and leaves the original files as they are. Desktop app, server or Docker. Can sort new books automatically." width="100%">
 </picture>
 </a>
 </p>
@@ -45,7 +45,7 @@ Free, open source and yours to build on.
 <a href="https://github.com/orbitalteapot/Open-Maternity">
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/orbitalteapot/orbitalteapot/main/assets/openmaternity-narrow.webp">
-  <img src="assets/openmaternity.webp" alt="Open Maternity (Flutter): a calm toolkit for the least calm weeks, with a contraction timer, movement counter and hospital-bag checklist. Works offline, no account, ads or tracking." width="100%">
+  <img src="assets/openmaternity.webp" alt="Open Maternity (Flutter). A pregnancy app with a contraction timer, movement counter and hospital-bag checklist. No account, no ads, no tracking. Works offline, in English, Norwegian, Swedish and Danish." width="100%">
 </picture>
 </a>
 </p>
@@ -54,7 +54,7 @@ Free, open source and yours to build on.
 <a href="https://github.com/orbitalteapot/Pi-Image-Studio">
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/orbitalteapot/orbitalteapot/main/assets/piimagestudio-narrow.webp">
-  <img src="assets/piimagestudio.webp" alt="Pi Image Studio (Python): your own Raspberry Pi system, put together in the browser, with login, Wi-Fi and apps already on the SD card. 28 apps and 15 boot animations." width="100%">
+  <img src="assets/piimagestudio.webp" alt="Pi Image Studio (Python). Make your own Raspberry Pi system in the browser. Your login, Wi-Fi and apps are ready the first time you turn it on. One of the boot animations is a teapot. 28 apps to choose from. 15 boot animations, or use your own." width="100%">
 </picture>
 </a>
 </p>
@@ -79,6 +79,6 @@ Free, open source and yours to build on.
 </picture>
 </p>
 
-The teapot? In HTTP, [error 418](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/418) means a server refuses to brew coffee because it is, permanently, a teapot. I respect that. 🫖
+Why a teapot? [Error 418, "I'm a teapot"](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/418), is an old internet joke: the server refuses to brew coffee because it is a teapot. 🫖
 
-Found a bug, got an idea, or just like teapots? Open an issue on any of the projects and say hi.
+Found a bug or have an idea? Open an issue on any of the projects.
