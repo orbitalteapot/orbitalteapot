@@ -11,22 +11,7 @@
 
 # Hey there 👋
 
-**As a kid I used to sneak into the study at night to play computer games.**
-
-The games came on floppy disks from the older neighbours: The Lost Vikings, Ugh! and Street Rod. Before long I cared more about the computer than the games. So I built one myself. Then came Linux, and then programming.
-
-I never really stopped. The computers just ended up in new places: electrical cabinets, road tunnels, fish farms, and a homelab of my own. Away from the keyboard, it is mostly cars.
-
-<p>
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/orbitalteapot/orbitalteapot/main/assets/experience-narrow-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/orbitalteapot/orbitalteapot/main/assets/experience-still.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/orbitalteapot/orbitalteapot/main/assets/experience-narrow.svg">
-  <img src="assets/experience.svg" alt="Experience and education, newest first. Software, data and AI since 2024. Subjects from a master's in Artificial Intelligence since 2024. Bachelor in Computer Engineering 2022 to 2024. Physics and Mathematics 2021 to 2022. Software, servers and networks 2019 to 2024. Industrial networks 2018 to 2019. Cyber Security 2016 to 2017. Control software and vision 2015 to 2018. Support for control systems 2013 to 2015. Drilling control systems 2011 to 2013. Electrician, trade certificate, 2009 to 2011. Automation, trade certificate, 2007 to 2009. Linux since 2002. Computers since 1995." width="100%">
-</picture>
-</p>
-
-**[More at orbitalteapot.github.io →](https://orbitalteapot.github.io)**
+I live in Norway and work with software and control systems. In my free time I work on open source projects, my homelab and cars.
 
 ## Projects
 
@@ -43,7 +28,7 @@ Free, open source and yours to build on.
 </a>
 </p>
 
-**[Download BookOrganizer for Windows, macOS or Linux →](https://github.com/orbitalteapot/OpenAudible-BookOrganizer/releases/latest)**
+[Download BookOrganizer for Windows, macOS or Linux →](https://github.com/orbitalteapot/OpenAudible-BookOrganizer/releases/latest)
 
 <p>
 <a href="https://github.com/orbitalteapot/Open-Maternity">
@@ -67,7 +52,7 @@ Free, open source and yours to build on.
 </a>
 </p>
 
-**[Download Pi Image Studio, or a ready-made image →](https://github.com/orbitalteapot/Pi-Image-Studio/releases)**
+[Download Pi Image Studio, or a ready-made image →](https://github.com/orbitalteapot/Pi-Image-Studio/releases)
 
 <p>
 <a href="https://github.com/orbitalteapot/human-brain-project">
@@ -80,7 +65,26 @@ Free, open source and yours to build on.
 </a>
 </p>
 
-## Tech stack
+## Background
+
+<details>
+<summary>Experience and education</summary>
+<br>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/orbitalteapot/orbitalteapot/main/assets/experience-narrow-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/orbitalteapot/orbitalteapot/main/assets/experience-still.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/orbitalteapot/orbitalteapot/main/assets/experience-narrow.svg">
+  <img src="assets/experience.svg" alt="Experience and education, newest first. Software, data and AI since 2024. Subjects from a master's in Artificial Intelligence since 2024. Bachelor in Computer Engineering 2022 to 2024. Physics and Mathematics 2021 to 2022. Software, servers and networks 2019 to 2024. Industrial networks 2018 to 2019. Cyber Security 2016 to 2017. Control software and vision 2015 to 2018. Support for control systems 2013 to 2015. Drilling control systems 2011 to 2013. Electrician, trade certificate, 2009 to 2011. Automation, trade certificate, 2007 to 2009. Linux since 2002. Computers since 1995." width="100%">
+</picture>
+</p>
+
+</details>
+
+<details>
+<summary>Tech stack</summary>
+<br>
 
 Tools I have used over the years.
 
@@ -93,7 +97,11 @@ Tools I have used over the years.
 </picture>
 </p>
 
-## Interests
+</details>
+
+<details>
+<summary>Interests</summary>
+<br>
 
 <p>
 <picture>
@@ -103,6 +111,10 @@ Tools I have used over the years.
   <img src="assets/interests.webp" alt="Cars and motorsport: building engines, tuning and racing. Trading systems: building and testing software for automated trading. Vision and AI: AI research, object detection with YOLO and NVIDIA Jetson, and running AI models locally. Tinkering with hardware: programming microcontrollers, Raspberry Pi and PLCs that work with sensors and motors. Homelab: Proxmox, Docker and self-hosted services. A good place to test ideas and try new tools." width="100%">
 </picture>
 </p>
+
+</details>
+
+There is a little more on [my website](https://orbitalteapot.github.io).
 
 ## Did you know?
 
@@ -124,4 +136,4 @@ Tools I have used over the years.
 </a>
 </p>
 
-Why a teapot? The name is borrowed. Bertrand Russell imagined [a teapot in orbit around the Sun](https://en.wikipedia.org/wiki/Russell%27s_teapot), and [error 418, "I'm a teapot"](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/418), is what you get if you ask one for coffee. 🫖
+The name comes from [Russell's teapot](https://en.wikipedia.org/wiki/Russell%27s_teapot), which orbits the Sun, and from [error 418, "I'm a teapot"](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/418). 🫖
